@@ -1,0 +1,72 @@
+{
+  "anuncio-01.txt": {
+    "area_m2": 68,
+    "quartos": 2,
+    "vagas": 1,
+    "bairro": "Pinheiros",
+    "preco": 890000
+  },
+  "anuncio-02.txt": {
+    "area_m2": 95,
+    "quartos": 3,
+    "vagas": 2,
+    "bairro": "Vila Mariana",
+    "preco": 1200000
+  },
+  "anuncio-03.txt": {
+    "area_m2": 27,
+    "quartos": 1,
+    "vagas": 0,
+    "bairro": "Centro",
+    "preco": 315000
+  },
+  "anuncio-04.txt": {
+    "area_m2": 180,
+    "quartos": 3,
+    "vagas": 3,
+    "bairro": "Vila Madalena",
+    "preco": 2450000
+  },
+  "anuncio-05.txt": {
+    "area_m2": 110,
+    "quartos": 3,
+    "vagas": 2,
+    "bairro": "Tatuapé",
+    "preco": null
+  },
+  "anuncio-06.txt": {
+    "area_m2": 45,
+    "quartos": 1,
+    "vagas": 1,
+    "bairro": "Moema",
+    "preco": 640000
+  },
+  "anuncio-07.txt": {
+    "area_m2": 210,
+    "quartos": 4,
+    "vagas": 4,
+    "bairro": "Perdizes",
+    "preco": 3800000
+  },
+  "anuncio-08.txt": {
+    "area_m2": 58,
+    "quartos": 2,
+    "vagas": null,
+    "bairro": "Santana",
+    "preco": 470000
+  },
+  "anuncio-09.txt": {
+    "area_m2": 74,
+    "quartos": 2,
+    "vagas": 1,
+    "bairro": "Itaim Bibi",
+    "preco": 1350000
+  },
+  "anuncio-10.txt": {
+    "area_m2": null,
+    "quartos": 3,
+    "vagas": 2,
+    "bairro": "Mooca",
+    "preco": null
+  }
+}
